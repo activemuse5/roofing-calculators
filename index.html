@@ -1,0 +1,556 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<link rel="icon" href="data:," />
+<title>Roofing Calculators — Roof Area, Shingles, Pitch, Rafter &amp; Cost (Free)</title>
+<meta name="description" content="Free roofing calculators: roof area &amp; squares, pitch, shingle bundles, rafter length, underlayment and roof cost. Estimates only — no signup." />
+<link rel="canonical" href="https://activemuse5.github.io/roofing-calculators/" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Roofing Calculators — Roof Area, Shingles, Pitch, Rafter &amp; Cost (Free)" />
+<meta property="og:description" content="Free roofing calculators: roof area &amp; squares, pitch, shingle bundles, rafter length, underlayment and roof cost. Estimates only — no signup." />
+<meta property="og:url" content="https://activemuse5.github.io/roofing-calculators/" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Roofing Calculators — Roof Area, Shingles, Pitch, Rafter &amp; Cost (Free)" />
+<meta name="twitter:description" content="Free roofing calculators: roof area &amp; squares, pitch, shingle bundles, rafter length, underlayment and roof cost. Estimates only — no signup." />
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4967536462781212" crossorigin="anonymous"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Roofing Calculators",
+      "url": "https://activemuse5.github.io/roofing-calculators/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Any",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "description": "Free roofing calculators: roof area & squares, pitch, shingle bundles, rafter length, underlayment and roof cost. Estimates only — no signup."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "What is a roofing square?", "acceptedAnswer": { "@type": "Answer", "text": "A roofing square is 100 square feet of roof surface. It is the unit roofers use to quote and order materials: a roof of 1,341.64 square feet is 13.42 squares. Squares are always rounded up when you order, because you cannot buy part of a bundle of shingles." } },
+        { "@type": "Question", "name": "How many bundles of shingles are in a square?", "acceptedAnswer": { "@type": "Answer", "text": "Three bundles per square is the standard for 3-tab and most architectural shingles — 33.3 square feet per bundle. Heavy designer and luxury shingles are packed four or five bundles to the square, so check the wrapper: the coverage printed on the bundle governs, not the rule of thumb." } },
+        { "@type": "Question", "name": "How much waste should I add when ordering roofing materials?", "acceptedAnswer": { "@type": "Answer", "text": "Add 10% for a simple gable roof, 15% for a roof with hips and valleys, and 20% for a very complex roof. Waste covers cut-offs at ridges, valleys and edges, and it also absorbs the lap loss on felt underlayment. The calculators on this page default to 10% and let you change it." } },
+        { "@type": "Question", "name": "What is a roof pitch factor?", "acceptedAnswer": { "@type": "Answer", "text": "The pitch factor converts a flat footprint area into the actual sloped roof area. It is the square root of 1 plus the square of the pitch: for a 6/12 pitch it is the square root of (1 + 0.5 squared), which is 1.118. Multiply the footprint area by the factor — a 40 by 30 foot footprint is 1,200 square feet flat, but 1,341.64 square feet of roof at 6/12." } },
+        { "@type": "Question", "name": "How long is a rafter — and do I deduct the ridge board?", "acceptedAnswer": { "@type": "Answer", "text": "A rafter's theoretical length is the square root of the run squared plus the rise squared. For a 30 foot span at 6/12 pitch, the run is 15 feet and the rise is 7.5 feet, so the plate-to-ridge length is 16.77 feet, plus a 1.68 foot tail for a 1.5 foot horizontal overhang — 18.45 feet in total. That length is theoretical: a framer deducts half the ridge-board thickness and the birdsmouth cut, and spans and loads follow local building code, not this calculator." } },
+        { "@type": "Question", "name": "How many rolls of felt underlayment do I need?", "acceptedAnswer": { "@type": "Answer", "text": "Divide the roof area, including waste, by the coverage per roll and round up. A 15-pound felt roll covers 400 square feet, a 30-pound roll covers 200, and a synthetic roll covers about 1,000. For the example house, 1,341.64 square feet plus 10% waste is 1,475.80 square feet, so 15-pound felt needs 4 rolls. Laps reduce a roll's effective coverage — a 400 square foot roll covers about 376 square feet after 2 inch laps — and the waste allowance absorbs that." } },
+        { "@type": "Question", "name": "How much does a new roof cost per square?", "acceptedAnswer": { "@type": "Answer", "text": "Installed asphalt shingles in the US typically cost 300 to 850 dollars per square: 3-tab shingles 300 to 600 dollars, architectural shingles 450 to 850 dollars. Material and labour rates vary by region, pitch and roof complexity, and the estimate on this page is a planning figure, never a quote — get at least three written bids from local roofers before you commit." } }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --bg:#f8fafc; --card:#ffffff; --ink:#0f172a; --muted:#475569; --line:#e2e8f0;
+    --accent:#1e40af; --accent-dark:#1e3a8a; --terra:#c2410c;
+    --tint:#eff6ff; --tint-line:#bfdbfe; --stat:#ffffff;
+    --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    line-height:1.55;font-size:16px}
+  button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+  a{color:var(--accent)}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+  /* Sticky nav */
+  nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+  .brand{font-weight:800;font-size:1.05rem;color:var(--ink);text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:8px}
+  .brand svg{flex:none}
+  nav a.nl{color:var(--muted);text-decoration:none;font-size:.92rem;font-weight:600;padding:8px 10px;border-radius:8px}
+  nav a.nl:hover{color:var(--accent);background:var(--tint)}
+  /* Hero */
+  header.hero{padding:34px 0 8px}
+  header.hero h1{font-size:2rem;line-height:1.15;margin:0 0 10px;letter-spacing:-.02em}
+  header.hero p{color:var(--muted);max-width:72ch;margin:0 0 12px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+  .chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:.85rem;font-weight:600;color:var(--muted)}
+  .chip b{color:var(--terra)}
+  /* Sections */
+  section{padding:26px 0 6px;scroll-margin-top:84px}
+  #top{scroll-margin-top:84px}
+  h2.sec{font-size:1.45rem;margin:0 0 6px;letter-spacing:-.01em}
+  p.secsub{color:var(--muted);margin:0 0 18px;max-width:75ch}
+  /* Tool cards */
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .tool{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:0 1px 2px rgba(15,23,42,.04)}
+  .tool-head{display:flex;gap:12px;align-items:flex-start;margin-bottom:14px}
+  .icon{flex:none;width:44px;height:44px;border-radius:10px;background:var(--tint);border:1px solid var(--tint-line);display:flex;align-items:center;justify-content:center}
+  .tool-head h3{margin:0;font-size:1.12rem;line-height:1.25}
+  .tool-head p{margin:2px 0 0;color:var(--muted);font-size:.9rem}
+  .fields{display:grid;grid-template-columns:1fr 1fr;gap:10px 12px}
+  .field label{display:block;font-size:.82rem;font-weight:700;color:var(--muted);margin-bottom:4px}
+  .field input,.field select{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:9px;font-size:1rem;background:#fff;color:var(--ink)}
+  .field input:focus,.field select:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+  .result{margin-top:16px;background:var(--tint);border:1px solid var(--tint-line);border-radius:12px;padding:16px}
+  .result .big-label{font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--accent)}
+  .result .big{font-size:2.1rem;font-weight:800;line-height:1.1;color:var(--accent-dark);margin:2px 0 12px}
+  .result .big small{font-size:1rem;font-weight:700;color:var(--muted)}
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .stat{background:var(--stat);border:1px solid var(--tint-line);border-radius:9px;padding:8px 10px}
+  .stat .v{font-size:1.08rem;font-weight:800}
+  .stat .k{font-size:.76rem;color:var(--muted);font-weight:600}
+  .formula{margin:12px 0 0;font-size:.85rem;color:var(--muted)}
+  .formula code{background:#fff;border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:.82rem;color:var(--ink)}
+  .help{margin:10px 0 0;font-size:.87rem;color:var(--muted)}
+  .help b{color:var(--terra)}
+  /* Guides */
+  .guide{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;margin-bottom:16px}
+  .guide h3{margin:0 0 8px;font-size:1.2rem}
+  .guide p{color:var(--muted);margin:0 0 10px}
+  .guide p:last-child{margin-bottom:0}
+  .worked{background:var(--tint);border:1px solid var(--tint-line);border-radius:10px;padding:12px 14px;color:var(--ink);font-size:.95rem}
+  .worked b{color:var(--accent-dark)}
+  /* FAQ */
+  details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:10px}
+  details summary{cursor:pointer;font-weight:700;padding:14px 16px;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center}
+  details summary::-webkit-details-marker{display:none}
+  details summary::after{content:"+";font-size:1.3rem;color:var(--accent);font-weight:800;flex:none}
+  details[open ] summary::after{content:"–"}
+  details .ans{padding:0 16px 16px;color:var(--muted)}
+  /* More calculators */
+  .links{display:flex;flex-wrap:wrap;gap:10px}
+  .links a{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;text-decoration:none;font-weight:600;font-size:.93rem;min-height:2.25rem;display:inline-flex;align-items:center}
+  .links a:hover{border-color:var(--accent);background:var(--tint)}
+  /* Trust */
+  .trust{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .trust .box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+  .trust h3{margin:0 0 8px;font-size:1.05rem}
+  .trust p{margin:0;color:var(--muted);font-size:.93rem}
+  footer{margin-top:34px;border-top:1px solid var(--line);background:#fff;padding:22px 0 30px}
+  footer p{margin:0 0 6px;color:var(--muted);font-size:.9rem}
+  footer p strong{color:var(--ink)}
+  @media (max-width:760px){
+    .grid,.trust{grid-template-columns:1fr}
+    header.hero h1{font-size:1.6rem}
+    .result .big{font-size:1.8rem}
+    nav a.nl{padding:8px 6px;font-size:.86rem}
+  }
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1e40af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M6 10v9h12v-9"/></svg>
+      Roofing Calculators
+    </a>
+    <a class="nl" href="#tools">Calculators</a>
+    <a class="nl" href="#guides">Guides</a>
+    <a class="nl" href="#faq">FAQ</a>
+    <a class="nl" href="#about">About</a>
+  </div>
+</nav>
+
+<div class="wrap" id="top">
+  <header class="hero">
+    <h1>Roofing Calculators — Area, Pitch, Shingles, Rafters &amp; Cost</h1>
+    <p>Six free roofing calculators that work the way roofers do: in squares, bundles and pitch factors. Work out your roof area and squares, check a roof pitch, count shingle bundles and ridge cap, size rafters, order underlayment and drip edge, and estimate what a new roof costs per square. Every result is an estimate for planning — never a quote.</p>
+    <div class="chips" aria-label="Example house used by all calculators">
+      <span class="chip">Example house: <b>40 ft × 30 ft</b> footprint</span>
+      <span class="chip">Pitch: <b>6/12</b></span>
+      <span class="chip">Waste allowance: <b>10%</b></span>
+      <span class="chip">Free · No sign-up · Runs in your browser</span>
+    </div>
+  </header>
+
+  <section id="tools">
+    <h2 class="sec">The six roofing calculators</h2>
+    <p class="secsub">All six tools start from the same example house — a 40 ft × 30 ft footprint at 6/12 pitch with 10% waste — so the numbers flow from one calculator to the next. Change any input and the result updates instantly.</p>
+
+    <div class="grid">
+
+      <!-- 1. Roof Area & Squares -->
+      <article class="tool" id="tool-area">
+        <div class="tool-head">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1e40af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 20h14"/><path d="M12 4v16" stroke-dasharray="3 3"/></svg></div>
+          <div><h3>Roof Area &amp; Squares Calculator</h3><p>Footprint and pitch in — true sloped roof area and roofing squares out.</p></div>
+        </div>
+        <div class="fields">
+          <div class="field"><label for="a-len">Building length (ft)</label><input id="a-len" type="number" inputmode="decimal" value="40" min="0" step="any"></div>
+          <div class="field"><label for="a-wid">Building width (ft)</label><input id="a-wid" type="number" inputmode="decimal" value="30" min="0" step="any"></div>
+          <div class="field"><label for="a-rise">Pitch rise (per 12)</label><input id="a-rise" type="number" inputmode="decimal" value="6" min="0" step="any"></div>
+          <div class="field"><label for="a-waste">Waste allowance (%)</label><input id="a-waste" type="number" inputmode="decimal" value="10" min="0" step="any"></div>
+        </div>
+        <div class="result" aria-live="polite">
+          <div class="big-label">Roof area</div>
+          <div class="big"><span id="a-area">1,341.64</span> <small>sq ft</small></div>
+          <div class="stats">
+            <div class="stat"><div class="v" id="a-factor">1.1180</div><div class="k">Pitch factor</div></div>
+            <div class="stat"><div class="v" id="a-squares">13.42</div><div class="k">Roofing squares</div></div>
+            <div class="stat"><div class="v" id="a-order">1,475.80 sq ft</div><div class="k">Order area (with waste)</div></div>
+            <div class="stat"><div class="v" id="a-osquares">14.76</div><div class="k">Squares to order</div></div>
+          </div>
+          <p class="formula">Formula: <code>factor = √(1 + (rise ÷ 12)²)</code> · <code>area = length × width × factor</code> · <code>squares = area ÷ 100</code>. Standard pitch-factor method used by roofing suppliers and estimating guides.</p>
+        </div>
+      </article>
+
+      <!-- 2. Roof Pitch -->
+      <article class="tool" id="tool-pitch">
+        <div class="tool-head">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1e40af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h16"/><path d="M4 20 20 8"/><path d="M4 13v7"/><path d="M15.5 12.5a5 5 0 0 1-3 4.5"/></svg></div>
+          <div><h3>Roof Pitch Calculator</h3><p>Convert rise and run into pitch, pitch factor, angle in degrees and slope percent.</p></div>
+        </div>
+        <div class="fields">
+          <div class="field"><label for="p-rise">Rise (in)</label><input id="p-rise" type="number" inputmode="decimal" value="6" min="0" step="any"></div>
+          <div class="field"><label for="p-run">Run (in)</label><input id="p-run" type="number" inputmode="decimal" value="12" min="0" step="any"></div>
+        </div>
+        <div class="result" aria-live="polite">
+          <div class="big-label">Roof pitch</div>
+          <div class="big"><span id="p-pitch">6.00</span><small>/12</small></div>
+          <div class="stats">
+            <div class="stat"><div class="v" id="p-factor">1.1180</div><div class="k">Pitch factor</div></div>
+            <div class="stat"><div class="v" id="p-angle">26.57°</div><div class="k">Angle</div></div>
+            <div class="stat"><div class="v" id="p-slope">50.0%</div><div class="k">Slope</div></div>
+            <div class="stat"><div class="v" id="p-ratio">1 : 2.00</div><div class="k">Rise : run ratio</div></div>
+          </div>
+          <p class="formula">Formula: <code>angle = arctan(rise ÷ run)</code> · <code>factor = √(1 + (rise ÷ run)²)</code> · <code>slope % = rise ÷ run × 100</code>. Pitch is always stated as rise over a 12-inch run in US roofing.</p>
+        </div>
+        <p class="help">Measure pitch from underneath in the attic with a level and tape, or with a pitch-finder app on the roof surface — never guess from the street; a 5/12 and a 6/12 look alike but change every area and rafter number.</p>
+      </article>
+
+      <!-- 3. Shingle Calculator -->
+      <article class="tool" id="tool-shingles">
+        <div class="tool-head">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1e40af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8l8-4 8 4-8 4z"/><path d="M4 13l8 4 8-4"/><path d="M4 18l8 4 8-4" opacity=".45"/></svg></div>
+          <div><h3>Shingle Calculator</h3><p>How many bundles of shingles do I need? Field bundles plus ridge-cap bundles.</p></div>
+        </div>
+        <div class="fields">
+          <div class="field"><label for="s-area">Roof area (sq ft)</label><input id="s-area" type="number" inputmode="decimal" value="1341.64" min="0" step="any"></div>
+          <div class="field"><label for="s-waste">Waste allowance (%)</label><input id="s-waste" type="number" inputmode="decimal" value="10" min="0" step="any"></div>
+          <div class="field"><label for="s-bps">Bundles per square</label><input id="s-bps" type="number" inputmode="decimal" value="3" min="0" step="any"></div>
+          <div class="field"><label for="s-ridge">Ridge + hip length (ft)</label><input id="s-ridge" type="number" inputmode="decimal" value="40" min="0" step="any"></div>
+          <div class="field"><label for="s-capcov">Cap coverage per bundle (ft)</label><input id="s-capcov" type="number" inputmode="decimal" value="33" min="0" step="any"></div>
+        </div>
+        <div class="result" aria-live="polite">
+          <div class="big-label">Shingle bundles to buy</div>
+          <div class="big"><span id="s-bundles">45</span> <small>bundles</small></div>
+          <div class="stats">
+            <div class="stat"><div class="v" id="s-squares">13.42</div><div class="k">Squares</div></div>
+            <div class="stat"><div class="v" id="s-sqw">14.76</div><div class="k">Squares with waste</div></div>
+            <div class="stat"><div class="v" id="s-cap">2</div><div class="k">Ridge-cap bundles</div></div>
+            <div class="stat"><div class="v" id="s-total">47</div><div class="k">Total bundles (field + cap)</div></div>
+          </div>
+          <p class="formula">Formula: <code>bundles = ceil(squares with waste × bundles per square)</code> · <code>cap bundles = ceil(ridge + hip ft ÷ coverage per bundle)</code>. Bundle counts always round up.</p>
+        </div>
+        <p class="help"><b>Read the wrapper:</b> purpose-made ridge-cap bundles typically cover only <b>20–25 ft</b> per bundle — if you use cap shingles instead of cutting 3-tabs, set the cap coverage to the figure printed on the wrapper. The coverage on the bundle governs, always. Heavy designer shingles run <b>4–5 bundles per square</b>, not 3 — change the bundles-per-square field to match your shingle.</p>
+      </article>
+
+      <!-- 4. Roof Cost Estimator -->
+      <article class="tool" id="tool-cost">
+        <div class="tool-head">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1e40af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 6v12M15 8.5c-.6-1-1.7-1.5-3-1.5-1.9 0-3 1-3 2.3 0 3 6 1.7 6 4.4 0 1.3-1.3 2.3-3 2.3-1.4 0-2.6-.6-3.2-1.6"/></svg></div>
+          <div><h3>Roof Cost Estimator</h3><p>What does a new roof cost per square? A planning estimate from your own rates.</p></div>
+        </div>
+        <div class="fields">
+          <div class="field"><label for="c-sq">Roof size (squares)</label><input id="c-sq" type="number" inputmode="decimal" value="14.76" min="0" step="any"></div>
+          <div class="field"><label for="c-mat">Material cost ($ / square)</label><input id="c-mat" type="number" inputmode="decimal" value="150" min="0" step="any"></div>
+          <div class="field"><label for="c-lab">Labor cost ($ / square)</label><input id="c-lab" type="number" inputmode="decimal" value="200" min="0" step="any"></div>
+          <div class="field"><label for="c-waste">Waste (%)</label><input id="c-waste" type="number" inputmode="decimal" value="10" min="0" step="any"></div>
+        </div>
+        <div class="result" aria-live="polite">
+          <div class="big-label">Estimated total</div>
+          <div class="big"><span id="c-total">$5,166.00</span></div>
+          <div class="stats">
+            <div class="stat"><div class="v" id="c-material">$2,214.00</div><div class="k">Material</div></div>
+            <div class="stat"><div class="v" id="c-labor">$2,952.00</div><div class="k">Labor</div></div>
+            <div class="stat"><div class="v" id="c-persq">$350.00</div><div class="k">Per square installed</div></div>
+            <div class="stat"><div class="v" id="c-persf">$3.85</div><div class="k">Per sq ft installed</div></div>
+          </div>
+          <p class="formula">Formula: <code>total = squares × (material + labor per square)</code> · <code>per sq ft = total ÷ (squares × 100 ÷ (1 + waste% ÷ 100))</code>. The squares input is the order quantity including waste, so the per-sq-ft figure divides the total by the actual roof area. Both rates are editable — replace them with figures from local quotes to localise the estimate.</p>
+        </div>
+        <p class="help">US installed asphalt shingles typically run <b>$300–$850 per square</b>: 3-tab about $300–$600, architectural about $450–$850. Rates vary widely by region, material, pitch and tear-off. This is a planning estimate, <b>never a quote</b> — get at least three written bids.</p>
+      </article>
+
+      <!-- 5. Rafter Length -->
+      <article class="tool" id="tool-rafter">
+        <div class="tool-head">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1e40af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18"/><path d="M3 20 21 6"/><path d="M3 12v8"/><path d="M17 8.5 21 6l-1.2 3.4"/></svg></div>
+          <div><h3>Rafter Length Calculator</h3><p>Common rafter length from span and pitch, including the eave tail.</p></div>
+        </div>
+        <div class="fields">
+          <div class="field"><label for="r-span">Building span (ft)</label><input id="r-span" type="number" inputmode="decimal" value="30" min="0" step="any"></div>
+          <div class="field"><label for="r-rise">Pitch rise (per 12)</label><input id="r-rise" type="number" inputmode="decimal" value="6" min="0" step="any"></div>
+          <div class="field"><label for="r-oh">Eave overhang (horizontal, ft)</label><input id="r-oh" type="number" inputmode="decimal" value="1.5" min="0" step="any"></div>
+        </div>
+        <div class="result" aria-live="polite">
+          <div class="big-label">Total rafter length</div>
+          <div class="big"><span id="r-total">18.45</span> <small>ft</small></div>
+          <div class="stats">
+            <div class="stat"><div class="v" id="r-riseout">7.50 ft</div><div class="k">Total rise</div></div>
+            <div class="stat"><div class="v" id="r-plate">16.77 ft</div><div class="k">Plate to ridge</div></div>
+            <div class="stat"><div class="v" id="r-tail">1.68 ft</div><div class="k">Tail (overhang)</div></div>
+            <div class="stat"><div class="v" id="r-angle">26.57°</div><div class="k">Roof angle</div></div>
+          </div>
+          <p class="formula">Formula: <code>run = span ÷ 2</code> · <code>rise = run × pitch ÷ 12</code> · <code>plate-to-ridge = run × pitch factor</code> · <code>tail = overhang × pitch factor</code>.</p>
+        </div>
+        <p class="help"><b>This length is theoretical.</b> A framer deducts half the ridge-board thickness and cuts the birdsmouth at the wall plate before the board is final. Allowable spans and loads follow your local building code and lumber tables — not this tool. This calculator is not structural advice.</p>
+      </article>
+
+      <!-- 6. Underlayment & Drip Edge -->
+      <article class="tool" id="tool-underlayment">
+        <div class="tool-head">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1e40af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="12" r="4.5"/><circle cx="8" cy="12" r="1.6"/><path d="M12.5 12H21v4H12.5"/><path d="M12.5 8.5H18"/></svg></div>
+          <div><h3>Underlayment &amp; Drip Edge Calculator</h3><p>Rolls of felt or synthetic underlayment, plus 10 ft drip-edge pieces.</p></div>
+        </div>
+        <div class="fields">
+          <div class="field"><label for="u-area">Roof area (sq ft)</label><input id="u-area" type="number" inputmode="decimal" value="1341.64" min="0" step="any"></div>
+          <div class="field"><label for="u-waste">Waste allowance (%)</label><input id="u-waste" type="number" inputmode="decimal" value="10" min="0" step="any"></div>
+          <div class="field"><label for="u-roll">Underlayment roll type</label>
+            <select id="u-roll">
+              <option value="400" selected>#15 felt — 400 sq ft / roll</option>
+              <option value="200">#30 felt — 200 sq ft / roll</option>
+              <option value="1000">Synthetic — 1,000 sq ft / roll</option>
+            </select></div>
+          <div class="field"><label for="u-drip">Drip-edge length (ft)</label><input id="u-drip" type="number" inputmode="decimal" value="114" min="0" step="any"></div>
+        </div>
+        <div class="result" aria-live="polite">
+          <div class="big-label">Underlayment rolls to buy</div>
+          <div class="big"><span id="u-rolls">4</span> <small>rolls</small></div>
+          <div class="stats">
+            <div class="stat"><div class="v" id="u-order">1,475.80 sq ft</div><div class="k">Order area (with waste)</div></div>
+            <div class="stat"><div class="v" id="u-pieces">12</div><div class="k">Drip-edge pieces (10 ft)</div></div>
+            <div class="stat"><div class="v" id="u-cover">400 sq ft</div><div class="k">Coverage per roll</div></div>
+            <div class="stat"><div class="v" id="u-leftover">124.20 sq ft</div><div class="k">Roll coverage left over</div></div>
+          </div>
+          <p class="formula">Formula: <code>rolls = ceil(order area ÷ coverage per roll)</code> · <code>drip-edge pieces = ceil(drip-edge ft ÷ 10)</code>. Both counts round up.</p>
+        </div>
+        <p class="help">Laps eat coverage: a 400 sq ft roll of #15 felt effectively covers about <b>376 sq ft</b> after standard 2″ side laps — the waste percentage absorbs that difference, which is why the order area includes it. Drip-edge length = <b>eaves (2 × building length) + rakes (2 × rafter length)</b>: for the example house that is 80 ft + 33.54 ft ≈ 114 ft.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="guides">
+    <h2 class="sec">Roofing guides</h2>
+    <p class="secsub">Three short, practical guides that show the working behind the calculators — each with the example house worked end to end.</p>
+
+    <article class="guide">
+      <h3>Guide 1 — How to measure a roof from the ground</h3>
+      <p>You do not need to climb onto a roof to size it. For a simple gable roof, the roof is two rectangles, and each rectangle's slope length is set by one number: the pitch factor. Start with the footprint — the outside dimensions of the building, including any eave overhang you plan to cover. Measure the length and width at ground level with a long tape, or pace it and verify against a known dimension such as a door width.</p>
+      <p>Next, find the pitch. Pitch is rise over run: how many inches the roof climbs for every 12 inches it runs horizontally. You can read it in the attic by holding a 12-inch level against the underside of a rafter and measuring the vertical drop at the end, or with a pitch gauge on a ladder at the eave. Convert pitch to a factor with √(1 + (rise ÷ 12)²): 4/12 gives 1.054, 6/12 gives 1.118, 8/12 gives 1.202, and 12/12 gives 1.414.</p>
+      <p>Multiply footprint area by the factor and you have the true sloped area. Then add waste — 10% for a plain gable, 15% once hips and valleys appear — and divide by 100 to get the squares you will actually order. Dormers, porches and extensions are measured as their own small rectangles and added on top.</p>
+      <p class="worked"><b>Worked example:</b> the example house is 40 ft × 30 ft, so the footprint is 1,200 sq ft. At 6/12 pitch the factor is 1.118, and 1,200 × 1.118 = <b>1,341.64 sq ft</b> of actual roof. Add 10% waste: 1,341.64 × 1.10 = <b>1,475.80 sq ft</b>, which is <b>14.76 squares</b> to order.</p>
+    </article>
+
+    <article class="guide">
+      <h3>Guide 2 — How many shingles do I need?</h3>
+      <p>Shingles are sold by the bundle and ordered by the square. One square covers 100 sq ft of roof, and standard 3-tab and most architectural shingles pack three bundles to the square — about 33.3 sq ft of coverage per bundle. So the field-shingle count is always: squares (including waste) × bundles per square, rounded up to a whole bundle. Never round down: a roof that is one bundle short stops the job, and the extra bundle is your repair stock for the next decade.</p>
+      <p>Two things catch people out. First, heavy designer and luxury shingles are thicker, so a bundle covers less — four or five bundles per square. The wrapper is the authority: use the coverage printed on it, not the three-bundle rule of thumb. Second, the ridge and hips need cap shingles. Purpose-made cap bundles cover roughly 20–25 ft each (some 3-tab cut-ups cover about 33 ft per bundle), so divide your total ridge-plus-hip length by the coverage on the wrapper and round up.</p>
+      <p>Waste is not optional padding. Every valley, ridge end and rake edge produces cut-offs, and starters and damaged shingles come out of the same pile. Ten percent suits a simple gable; allow 15% for hips and valleys and 20% for a cut-up roof.</p>
+      <p class="worked"><b>Worked example:</b> the example roof is 13.42 squares; with 10% waste that is 14.76 squares. Field bundles: 14.76 × 3 = 44.28, rounded up to <b>45 bundles</b>. The ridge runs 40 ft and cap coverage is 33 ft per bundle: 40 ÷ 33 = 1.21, rounded up to <b>2 ridge-cap bundles</b> — 47 bundles on the truck in total.</p>
+    </article>
+
+    <article class="guide">
+      <h3>Guide 3 — What does a new roof cost per square?</h3>
+      <p>Roofers price by the square, and for installed asphalt shingles in the US the realistic planning range is $300–$850 per square. Plain 3-tab work sits at the bottom, roughly $300–$600 per square; architectural (dimensional) shingles — the most common choice today — run about $450–$850. The example estimator on this page uses $150 per square for materials and $200 for labour, $350 per square installed, which is a fair low-to-mid planning figure, not a promise.</p>
+      <p>What moves a bid inside that range? Pitch is the big one: steep roofs are slower and need more safety gear. Then come tear-off and disposal of the old roof, the number of layers to remove, decking repairs found underneath, roof complexity (valleys, chimneys, skylights), underlayment and ventilation upgrades, and your region's labour market. A quote that itemises these is worth more than a single round number.</p>
+      <p>And the cheapest quote is not always the cheapest roof. A low bid often wins by thinning the parts you cannot see once the shingles are on: lighter underlayment, skipped ice-and-water shield at the eaves, reused flashing, fewer nails per shingle. Those savings surface years later as leaks and a shorter roof life — and re-doing the hidden layers means paying for the roof twice. Compare bids on specification first, then on price, and get at least three written quotes before committing.</p>
+      <p class="worked"><b>Worked example:</b> the example house needs 14.76 squares to order. At $350 per square installed, 14.76 × $350 = <b>$5,166.00</b> — split as $2,214.00 materials and $2,952.00 labour at the estimator's default rates.</p>
+    </article>
+  </section>
+
+  <section id="faq">
+    <h2 class="sec">Frequently asked questions</h2>
+    <p class="secsub">Straight answers to the questions every roofing estimate turns on.</p>
+
+    <details>
+      <summary>What is a roofing square?</summary>
+      <div class="ans">A roofing square is 100 square feet of roof surface. It is the unit roofers use to quote and order materials: a roof of 1,341.64 square feet is 13.42 squares. Squares are always rounded up when you order, because you cannot buy part of a bundle of shingles.</div>
+    </details>
+    <details>
+      <summary>How many bundles of shingles are in a square?</summary>
+      <div class="ans">Three bundles per square is the standard for 3-tab and most architectural shingles — 33.3 square feet per bundle. Heavy designer and luxury shingles are packed four or five bundles to the square, so check the wrapper: the coverage printed on the bundle governs, not the rule of thumb.</div>
+    </details>
+    <details>
+      <summary>How much waste should I add when ordering roofing materials?</summary>
+      <div class="ans">Add 10% for a simple gable roof, 15% for a roof with hips and valleys, and 20% for a very complex roof. Waste covers cut-offs at ridges, valleys and edges, and it also absorbs the lap loss on felt underlayment. The calculators on this page default to 10% and let you change it.</div>
+    </details>
+    <details>
+      <summary>What is a roof pitch factor?</summary>
+      <div class="ans">The pitch factor converts a flat footprint area into the actual sloped roof area. It is the square root of 1 plus the square of the pitch: for a 6/12 pitch it is the square root of (1 + 0.5 squared), which is 1.118. Multiply the footprint area by the factor — a 40 by 30 foot footprint is 1,200 square feet flat, but 1,341.64 square feet of roof at 6/12.</div>
+    </details>
+    <details>
+      <summary>How long is a rafter — and do I deduct the ridge board?</summary>
+      <div class="ans">A rafter's theoretical length is the square root of the run squared plus the rise squared. For a 30 foot span at 6/12 pitch, the run is 15 feet and the rise is 7.5 feet, so the plate-to-ridge length is 16.77 feet, plus a 1.68 foot tail for a 1.5 foot horizontal overhang — 18.45 feet in total. That length is theoretical: a framer deducts half the ridge-board thickness and the birdsmouth cut, and spans and loads follow local building code, not this calculator.</div>
+    </details>
+    <details>
+      <summary>How many rolls of felt underlayment do I need?</summary>
+      <div class="ans">Divide the roof area, including waste, by the coverage per roll and round up. A 15-pound felt roll covers 400 square feet, a 30-pound roll covers 200, and a synthetic roll covers about 1,000. For the example house, 1,341.64 square feet plus 10% waste is 1,475.80 square feet, so 15-pound felt needs 4 rolls. Laps reduce a roll's effective coverage — a 400 square foot roll covers about 376 square feet after 2 inch laps — and the waste allowance absorbs that.</div>
+    </details>
+    <details>
+      <summary>How much does a new roof cost per square?</summary>
+      <div class="ans">Installed asphalt shingles in the US typically cost 300 to 850 dollars per square: 3-tab shingles 300 to 600 dollars, architectural shingles 450 to 850 dollars. Material and labour rates vary by region, pitch and roof complexity, and the estimate on this page is a planning figure, never a quote — get at least three written bids from local roofers before you commit.</div>
+    </details>
+  </section>
+
+  <section id="more">
+    <h2 class="sec">More free calculators</h2>
+    <p class="secsub">The rest of the Activemuse5 tools family — same deal: free, no sign-up, everything runs in your browser.</p>
+    <div class="links">
+      <a href="https://activemuse5.github.io/">Activemuse5 Tools</a>
+      <a href="https://activemuse5.github.io/freelance-money-toolkit/">Freelance Money Toolkit</a>
+      <a href="https://activemuse5.github.io/home-diy-calculators/">Home DIY Calculators</a>
+      <a href="https://activemuse5.github.io/pet-care-calculators/">Pet Care Calculators</a>
+      <a href="https://activemuse5.github.io/freight-ltl-calculators/">Freight / LTL Calculators</a>
+      <a href="https://activemuse5.github.io/fitness-calculators/">Fitness Calculators</a>
+      <a href="https://activemuse5.github.io/gpa-grade-calculators/">GPA &amp; Grade Calculators</a>
+      <a href="https://activemuse5.github.io/date-time-calculators/">Date &amp; Time Calculators</a>
+      <a href="https://activemuse5.github.io/tip-bill-calculators/">Tip &amp; Bill Calculators</a>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2 class="sec">About this site</h2>
+    <div class="trust">
+      <div class="box">
+        <h3>About</h3>
+        <p>Roofing Calculators is a free set of six planning tools for homeowners, DIYers and small roofing crews: roof area and squares, roof pitch, shingle bundles, roof cost, rafter length, and underlayment with drip edge. Every tool shows its formula and works from one consistent example house so you can follow the numbers from area to order list. Results are estimates for planning only — never a quote, and never structural advice. Always confirm measurements, spans and loads against local building code and a qualified roofer before ordering or building.</p>
+      </div>
+      <div class="box">
+        <h3>Privacy</h3>
+        <p>These calculators run 100% in your browser. Nothing you type is uploaded, stored or tracked by this page — there is no account, no form submission and no analytics. The page carries the Google AdSense code (publisher ca-pub-4967536462781212), but ads are not yet active; if ads are enabled in future, Google may use cookies to serve them, as described in Google's own privacy policy. Closing the tab clears everything.</p>
+      </div>
+      <div class="box">
+        <h3>Terms</h3>
+        <p>Use these tools for planning and budgeting only. Figures are estimates based on the inputs and standard formulas shown on this page; material coverage, prices and labour rates vary by manufacturer, region and roof condition. Cost figures are US national ranges and are fully editable — they are not a quote, bid or contract. Rafter results are theoretical lengths, not structural advice: spans, loads and cuts must follow your local building code and professional judgement. We accept no liability for orders placed or work carried out based on these estimates.</p>
+      </div>
+      <div class="box">
+        <h3>Affiliate Disclosure</h3>
+        <p>This site currently carries no affiliate links and earns no commission on any product mentioned. Material types and coverage figures are named generically, from manufacturer wrapper data, so you can compare like with like. If affiliate links are ever added, they will be labelled as such on this page before they go live, and they will never change a calculator's formula or result.</p>
+      </div>
+      <div class="box">
+        <h3>Contact</h3>
+        <p>Spotted a wrong number, a formula you would calculate differently, or a tool you wish existed? Email <a href="mailto:janmeshverma6@gmail.com">janmeshverma6@gmail.com</a> with the calculator name and your inputs, and it will be checked against the published formulas. Please do not send roof photos or addresses — a text description of the dimensions is all a calculation check needs.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Roofing Calculators — free, no sign-up, runs 100% in your browser.</strong></p>
+    <p>Revenue $0.00 — traffic no data — monetization not active.</p>
+    <p>Estimates only — never a quote, never structural advice. Verify all figures before ordering materials.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  function num(id){ var v = parseFloat(document.getElementById(id).value); return isFinite(v) ? v : 0; }
+  function set(id, txt){ document.getElementById(id).textContent = txt; }
+  function r2(v){ return Math.round(v * 100) / 100; }
+  // Round to 2dp BEFORE ceil, so an exact whole number is never bumped up by float error.
+  function ceilGuard(v){ return Math.ceil(r2(v) - 1e-9) || 0; }
+  function f2(v){ return v.toLocaleString("en-US",{minimumFractionDigits:2, maximumFractionDigits:2}); }
+  function f4(v){ return v.toFixed(4); }
+  function money(v){ return "$" + f2(v); }
+  function on(id, fn){ document.getElementById(id).addEventListener("input", fn); document.getElementById(id).addEventListener("change", fn); }
+
+  /* 1. Roof Area & Squares */
+  function calcArea(){
+    var L = num("a-len"), W = num("a-wid"), rise = num("a-rise"), waste = num("a-waste");
+    var factor = Math.sqrt(1 + Math.pow(rise/12, 2));
+    var area = L * W * factor;
+    var order = area * (1 + waste/100);
+    set("a-area", f2(area));
+    set("a-factor", f4(factor));
+    set("a-squares", f2(area/100));
+    set("a-order", f2(order) + " sq ft");
+    set("a-osquares", f2(order/100));
+  }
+  ["a-len","a-wid","a-rise","a-waste"].forEach(function(id){ on(id, calcArea); });
+
+  /* 2. Roof Pitch */
+  function calcPitch(){
+    var rise = num("p-rise"), run = num("p-run");
+    if (run <= 0){ set("p-pitch","—"); return; }
+    var ratio = rise/run;
+    var pitch12 = ratio * 12;
+    var factor = Math.sqrt(1 + ratio*ratio);
+    var angle = Math.atan(ratio) * 180/Math.PI;
+    set("p-pitch", f2(pitch12));
+    set("p-factor", f4(factor));
+    set("p-angle", f2(angle) + "°");
+    set("p-slope", (ratio*100).toFixed(1) + "%");
+    set("p-ratio", rise > 0 ? "1 : " + f2(run/rise) : "—");
+  }
+  ["p-rise","p-run"].forEach(function(id){ on(id, calcPitch); });
+
+  /* 3. Shingles */
+  function calcShingles(){
+    var area = num("s-area"), waste = num("s-waste"), bps = num("s-bps");
+    var ridge = num("s-ridge"), capcov = num("s-capcov");
+    var squares = area/100;
+    var sqw = r2(squares * (1 + waste/100));
+    var bundles = ceilGuard(sqw * bps);
+    var cap = capcov > 0 ? ceilGuard(ridge/capcov) : 0;
+    set("s-bundles", bundles.toLocaleString("en-US"));
+    set("s-squares", f2(squares));
+    set("s-sqw", f2(sqw));
+    set("s-cap", cap.toLocaleString("en-US"));
+    set("s-total", (bundles + cap).toLocaleString("en-US"));
+  }
+  ["s-area","s-waste","s-bps","s-ridge","s-capcov"].forEach(function(id){ on(id, calcShingles); });
+
+  /* 4. Roof Cost */
+  function calcCost(){
+    var sq = num("c-sq"), mat = num("c-mat"), lab = num("c-lab"), waste = num("c-waste");
+    var m = sq * mat, l = sq * lab, total = m + l;
+    var actualArea = sq * 100 / (1 + waste/100);
+    set("c-total", money(total));
+    set("c-material", money(m));
+    set("c-labor", money(l));
+    set("c-persq", money(mat + lab));
+    set("c-persf", actualArea > 0 ? "$" + f2(total/actualArea) : "$0.00");
+  }
+  ["c-sq","c-mat","c-lab","c-waste"].forEach(function(id){ on(id, calcCost); });
+
+  /* 5. Rafter Length */
+  function calcRafter(){
+    var span = num("r-span"), rise12 = num("r-rise"), oh = num("r-oh");
+    var run = span/2;
+    var factor = Math.sqrt(1 + Math.pow(rise12/12, 2));
+    var rise = run * rise12/12;
+    var plate = run * factor;
+    var tail = oh * factor;
+    var angle = Math.atan(rise12/12) * 180/Math.PI;
+    set("r-total", f2(plate + tail));
+    set("r-riseout", f2(rise) + " ft");
+    set("r-plate", f2(plate) + " ft");
+    set("r-tail", f2(tail) + " ft");
+    set("r-angle", f2(angle) + "°");
+  }
+  ["r-span","r-rise","r-oh"].forEach(function(id){ on(id, calcRafter); });
+
+  /* 6. Underlayment & Drip Edge */
+  function calcUnder(){
+    var area = num("u-area"), waste = num("u-waste");
+    var cover = parseFloat(document.getElementById("u-roll").value) || 400;
+    var drip = num("u-drip");
+    var order = area * (1 + waste/100);
+    var rolls = cover > 0 ? ceilGuard(order/cover) : 0;
+    var pieces = ceilGuard(drip/10);
+    set("u-rolls", rolls.toLocaleString("en-US"));
+    set("u-order", f2(order) + " sq ft");
+    set("u-pieces", pieces.toLocaleString("en-US"));
+    set("u-cover", cover.toLocaleString("en-US") + " sq ft");
+    set("u-leftover", f2(Math.max(0, rolls * cover - order)) + " sq ft");
+  }
+  ["u-area","u-waste","u-drip"].forEach(function(id){ on(id, calcUnder); });
+  on("u-roll", calcUnder);
+
+  calcArea(); calcPitch(); calcShingles(); calcCost(); calcRafter(); calcUnder();
+})();
+</script>
+</body>
+</html>
