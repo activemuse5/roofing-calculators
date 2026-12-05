@@ -38,7 +38,8 @@
         { "@type": "Question", "name": "What is a roof pitch factor?", "acceptedAnswer": { "@type": "Answer", "text": "The pitch factor converts a flat footprint area into the actual sloped roof area. It is the square root of 1 plus the square of the pitch: for a 6/12 pitch it is the square root of (1 + 0.5 squared), which is 1.118. Multiply the footprint area by the factor — a 40 by 30 foot footprint is 1,200 square feet flat, but 1,341.64 square feet of roof at 6/12." } },
         { "@type": "Question", "name": "How long is a rafter — and do I deduct the ridge board?", "acceptedAnswer": { "@type": "Answer", "text": "A rafter's theoretical length is the square root of the run squared plus the rise squared. For a 30 foot span at 6/12 pitch, the run is 15 feet and the rise is 7.5 feet, so the plate-to-ridge length is 16.77 feet, plus a 1.68 foot tail for a 1.5 foot horizontal overhang — 18.45 feet in total. That length is theoretical: a framer deducts half the ridge-board thickness and the birdsmouth cut, and spans and loads follow local building code, not this calculator." } },
         { "@type": "Question", "name": "How many rolls of felt underlayment do I need?", "acceptedAnswer": { "@type": "Answer", "text": "Divide the roof area, including waste, by the coverage per roll and round up. A 15-pound felt roll covers 400 square feet, a 30-pound roll covers 200, and a synthetic roll covers about 1,000. For the example house, 1,341.64 square feet plus 10% waste is 1,475.80 square feet, so 15-pound felt needs 4 rolls. Laps reduce a roll's effective coverage — a 400 square foot roll covers about 376 square feet after 2 inch laps — and the waste allowance absorbs that." } },
-        { "@type": "Question", "name": "How much does a new roof cost per square?", "acceptedAnswer": { "@type": "Answer", "text": "Installed asphalt shingles in the US typically cost 300 to 850 dollars per square: 3-tab shingles 300 to 600 dollars, architectural shingles 450 to 850 dollars. Material and labour rates vary by region, pitch and roof complexity, and the estimate on this page is a planning figure, never a quote — get at least three written bids from local roofers before you commit." } }
+        { "@type": "Question", "name": "How much does a new roof cost per square?", "acceptedAnswer": { "@type": "Answer", "text": "Installed asphalt shingles in the US typically cost 300 to 850 dollars per square: 3-tab shingles 300 to 600 dollars, architectural shingles 450 to 850 dollars. Material and labour rates vary by region, pitch and roof complexity, and the estimate on this page is a planning figure, never a quote — get at least three written bids from local roofers before you commit." } },
+        { "@type": "Question", "name": "How do I work out my roof's pitch?", "acceptedAnswer": { "@type": "Answer", "text": "Measure the rise over a 12 inch run: hold a 12 inch level against the underside of a rafter in the attic and measure the vertical drop at the far end — that distance in inches is the rise. A 6 inch drop is a 6/12 pitch, which is 26.57 degrees, a 50.0% slope and a pitch factor of 1.1180. The Roof Pitch Calculator above does the conversion for any rise and run, and Guide 4 walks through the measurement step by step." } }
       ]
     }
   ]
@@ -212,7 +213,7 @@
             <div class="stat"><div class="v" id="p-slope">50.0%</div><div class="k">Slope</div></div>
             <div class="stat"><div class="v" id="p-ratio">1 : 2.00</div><div class="k">Rise : run ratio</div></div>
           </div>
-          <p class="formula">Formula: <code>angle = arctan(rise ÷ run)</code> · <code>factor = √(1 + (rise ÷ run)²)</code> · <code>slope % = rise ÷ run × 100</code>. Pitch is always stated as rise over a 12-inch run in US roofing.</p>
+          <p class="formula">Formula: <code>angle = arctan(rise ÷ run)</code> · <code>factor = √(1 + (rise ÷ run)²)</code> · <code>slope % = rise ÷ run × 100</code>. Pitch is always stated as rise over a 12-inch run in US roofing. See <a href="#guide-pitch">Guide 4: how to work out your roof's pitch</a> for worked examples.</p>
         </div>
         <p class="help">Measure pitch from underneath in the attic with a level and tape, or with a pitch-finder app on the roof surface — never guess from the street; a 5/12 and a 6/12 look alike but change every area and rafter number.</p>
       </article>
@@ -331,7 +332,7 @@
 
   <section id="guides">
     <h2 class="sec">Roofing guides</h2>
-    <p class="secsub">Three short, practical guides that show the working behind the calculators — each with the example house worked end to end.</p>
+    <p class="secsub">Four short, practical guides that show the working behind the calculators — each with the example house worked end to end.</p>
 
     <article class="guide">
       <h3>Guide 1 — How to measure a roof from the ground</h3>
@@ -356,6 +357,14 @@
       <p>And the cheapest quote is not always the cheapest roof. A low bid often wins by thinning the parts you cannot see once the shingles are on: lighter underlayment, skipped ice-and-water shield at the eaves, reused flashing, fewer nails per shingle. Those savings surface years later as leaks and a shorter roof life — and re-doing the hidden layers means paying for the roof twice. Compare bids on specification first, then on price, and get at least three written quotes before committing.</p>
       <p class="worked"><b>Worked example:</b> the example house needs 14.76 squares to order. At $350 per square installed, 14.76 × $350 = <b>$5,166.00</b> — split as $2,214.00 materials and $2,952.00 labour at the estimator's default rates.</p>
     </article>
+
+    <article class="guide" id="guide-pitch">
+      <h3>Guide 4 — Roof pitch: how to work out your roof's pitch</h3>
+      <p>Roof pitch is the steepness of a roof, stated as rise over run: how many inches the roof climbs for every 12 inches it runs horizontally. A 6/12 roof climbs 6 inches in every 12 — a gentle, walkable slope — while a 12/12 roof climbs 12 inches in 12, a 45.00° slope you would not want to stand on. Pitch is the one number that turns a flat footprint into a sloped roof: it sets the pitch factor, which sets the true roof area, and it sets the rafter length too.</p>
+      <p>The same pitch can be stated four ways, and roofers, suppliers and building guides each prefer a different one. The ratio form is 6/12. As an angle it is arctan(rise ÷ run): arctan(0.5) is 26.57°. As a slope percentage it is rise ÷ run × 100, so 6/12 is a 50.0% slope. And as a pitch factor it is √(1 + (rise ÷ run)²), which for 6/12 is 1.1180 — the number that converts footprint area into roof area. The roof pitch calculator above converts between all four: enter any rise and run and it gives you the pitch, the factor, the angle and the slope in one go.</p>
+      <p>To measure pitch yourself, work from inside the attic: hold a 12-inch level flat against the underside of a rafter and measure the vertical distance from the level's far end down to the rafter. That distance, in inches, is the rise over 12. A pitch gauge or a phone app held on the roof surface does the same job from outside. Never guess pitch from the street — a 5/12 and a 6/12 look alike from the ground but change every area, shingle and rafter number on the page. Common pitches run from near-flat to very steep: 1/12 is almost flat at 4.76° with a factor of 1.0035; 4/12 is a low slope at 18.43° and 1.0541; 8/12 is steep at 33.69° and 1.2019; and 12/12 is 45.00° with a factor of 1.4142. Steeper is dearer: the same 1,200 sq ft footprint needs 1,697.06 sq ft of roofing at 12/12 against 1,341.64 sq ft at 6/12, and steep roofs cost more per square to install, as Guide 3 explains.</p>
+      <p class="worked"><b>Worked example:</b> the example house measures 6 in of rise over a 12 in run, so its pitch is <b>6.00/12</b>. The angle is arctan(6 ÷ 12) = <b>26.57°</b>, the pitch factor is √(1 + 0.5²) = <b>1.1180</b>, and the slope is 6 ÷ 12 × 100 = <b>50.0%</b> — a rise-to-run ratio of 1 : 2.00. The same footprint at 4/12 would be 18.43°, factor 1.0541, slope 33.3%; at 8/12 it is 33.69°, factor 1.2019, slope 66.7%.</p>
+    </article>
   </section>
 
   <section id="faq">
@@ -377,6 +386,10 @@
     <details>
       <summary>What is a roof pitch factor?</summary>
       <div class="ans">The pitch factor converts a flat footprint area into the actual sloped roof area. It is the square root of 1 plus the square of the pitch: for a 6/12 pitch it is the square root of (1 + 0.5 squared), which is 1.118. Multiply the footprint area by the factor — a 40 by 30 foot footprint is 1,200 square feet flat, but 1,341.64 square feet of roof at 6/12.</div>
+    </details>
+    <details>
+      <summary>How do I work out my roof's pitch?</summary>
+      <div class="ans">Measure the rise over a 12 inch run: hold a 12 inch level against the underside of a rafter in the attic and measure the vertical drop at the far end — that distance in inches is the rise. A 6 inch drop is a 6/12 pitch, which is 26.57 degrees, a 50.0% slope and a pitch factor of 1.1180. The Roof Pitch Calculator above does the conversion for any rise and run, and Guide 4 walks through the measurement step by step.</div>
     </details>
     <details>
       <summary>How long is a rafter — and do I deduct the ridge board?</summary>
@@ -406,6 +419,7 @@
       <a href="https://activemuse5.github.io/date-time-calculators/">Date &amp; Time Calculators</a>
       <a href="https://activemuse5.github.io/tip-bill-calculators/">Tip &amp; Bill Calculators</a>
       <a href="https://activemuse5.github.io/paycheck-calculators/">Paycheck Calculators</a>
+      <a href="https://activemuse5.github.io/electricity-energy-calculators/">Electricity &amp; Energy Calculators</a>
     </div>
   </section>
 
